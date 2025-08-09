@@ -1,0 +1,9 @@
+# Build & run rules for this project (cppgame)
+- Always use CMake with the provided presets/tasks.
+- Dependencies are via vcpkg manifest; install into ./vcpkg_installed/.
+- Do NOT modify: ./_build/, ./vcpkg_installed/, ./tools/vcpkg/
+- Generator: Visual Studio 17 2022 (no Ninja).
+- Configure Debug:  cmake --preset debug
+- Build Debug:      cmake --build --preset debug
+- Run Debug:        _build/debug/cppgame.exe
+- Sources live under ./src. Keep code minimal and fast.
